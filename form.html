@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review</title>
+    <meta name="description" content="Product review Form, rating, review, date of instalation">
+    <meta name="author" content="Flavien Mabouba">
+    
+
+    <link rel="stylesheet" href="styles/small-form.css">
+    <link rel="stylesheet" href="styles/large-form.css">
+    
+</head>
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+    <main>
+        <form action="review.html" method="get" class="rf1">
+            
+            <label for="pname">Product Name</label>
+            <select name="product" id="pname" required>
+                <option value="" disabled selected>Select a Product... </option>
+            </select>
+            
+            <div class="stars">Overall Rating</div>
+            <label><input type="radio" id="one" name="stars" value="1" required>⭐</label>
+            <label><input type="radio" id="two" name="stars" value="2" required>⭐⭐</label>
+            <label><input type="radio" id="three" name="stars" value="3" required>⭐⭐⭐</label>
+            <label><input type="radio" id="four" name="stars" value="4" required>⭐⭐⭐⭐</label>
+            <label><input type="radio" id="five" name="stars" value="5" required>⭐⭐⭐⭐⭐</label>
+            
+            <label>Date of Installation <input type="date" id="time" name="completeDate" required></label>
+            
+            <div>Which features did you find useful in the product?</div>
+            <p>(Check all that apply)</p>
+            <div class="features">
+                <label><input type="checkbox" id="f1" name="Durability" value="yes">Durability</label>
+                <label><input type="checkbox" id="f2" name="Ease" value="yes">Ease of Use</label>
+                <label><input type="checkbox" id="f3" name="Performance" value="yes">Performance</label>
+                <label><input type="checkbox" id="f4" name="Design" value="yes">Design</label>
+            </div>
+            
+            
+
+            <label for="feedback">Written Review (Optional)</label>
+            <textarea id=feedback name="review"></textarea>
+            
+    
+            <label>Your Name (Optional)<input type="text" id="username" name="name"></label>
+            
+            <input type="submit" value="Post Review">
+        </form>
+    </main>
+    <footer>
+        <p>©<span id="currentyear"></span>🦩Flavien Mabouba🦩Gabon</p>
+        <p><span id="lastModified"></span></p>
+    </footer>
+    <script src="scripts/form.js" defer></script>
+</body>
+</html>
